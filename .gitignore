@@ -1,0 +1,5 @@
+config.json
+faults.json
+__pycache__/
+*.pyc
+.env
